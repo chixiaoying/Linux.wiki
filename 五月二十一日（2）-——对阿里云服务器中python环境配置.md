@@ -17,4 +17,13 @@
 2)解压Python-3.7.0.tgz
      tar -zxvf Python-3.7.0.tgz
 3)创建一个空文件夹，用于存放python3程序
-这里我先前创建的python文件夹用来存放所有python文件，所以
+这里我先前创建的python文件夹用来存放所有python文件，所以直接存储到此文件夹中
+4）执行配置文件，编译，编译安装
+    cd Python-3.7.0
+    ./configure —prefix=/user/local/python3
+    Make && make install
+5)建立软连接
+    ln -s /user/local/python3/bin/python3.7 /user/bin/python3
+    ln -s /user/local/python3/bin/pip3.7 /user/bin/pip3
+
+    
